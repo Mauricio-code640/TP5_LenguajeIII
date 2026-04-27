@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>TP5 - Registro de Alumno UCASAL</title>
+    <link rel="stylesheet" href="tp5.css">
+</head>
+<body>
+
+    <div class="caja-registro">
+        <h2>Formulario de Inscripción</h2>
+        <p>Facultad de Ingeniería - Ingeniería Informática [cite: 3]</p>
+
+        <div id="zona-errores" class="oculto"></div>
+
+        <form id="miFormulario">
+            <div class="campo">
+                <label>Nombre:</label>
+                <input type="text" id="nomUser" placeholder="Tu nombre">
+            </div>
+
+            <div class="campo">
+                <label>Apellido:</label>
+                <input type="text" id="apeUser" placeholder="Tu apellido">
+            </div>
+
+            <div class="campo">
+                <label>Email Institucional:</label>
+                <input type="email" id="correoUser" placeholder="usuario@ucasal.edu.ar">
+            </div>
+
+            <div class="campo">
+                <label>Fecha de Nacimiento:</label>
+                <input type="date" id="fechaUser">
+            </div>
+
+            <div class="campo">
+                <label>Contraseña:</label>
+                <input type="password" id="passUno">
+            </div>
+
+            <div class="campo">
+                <label>Repetir Contraseña:</label>
+                <input type="password" id="passDos">
+            </div>
+
+            <button type="submit" id="btnEnviar">Registrarme</button>
+        </form>
+
+        <div id="mensajeExito" class="oculto">
+            ¡Registro completado con éxito!
+        </div>
+    </div>
+
+    <script src="tp5.js"></script>
+</body>
+</html>

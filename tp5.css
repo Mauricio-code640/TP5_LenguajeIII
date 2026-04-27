@@ -1,0 +1,63 @@
+body {
+    background-color: #e9ecef;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.caja-registro {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    width: 400px;
+}
+
+h2 { color: #004a99; text-align: center; }
+
+.campo { margin-bottom: 15px; }
+
+label { display: block; margin-bottom: 5px; font-weight: bold; }
+
+input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Para que el padding no agrande el input */
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #004a99;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover { background-color: #003366; }
+
+#zona-errores {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    border: 1px solid #f5c6cb;
+    white-space: pre-line; /* Para respetar los saltos de línea \n */
+}
+
+#mensajeExito {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 10px;
+    text-align: center;
+    margin-top: 20px;
+    border-radius: 4px;
+}
+
+.oculto { display: none; }
